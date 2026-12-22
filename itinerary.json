@@ -1,0 +1,339 @@
+{
+ "itineraryId": "476956",
+ "name": "TAT KUL Costa Rica Trip!",
+ "clientName": null,
+ "markers": [
+  {
+   "id": "8591463",
+   "poId": "419365",
+   "type": "Transportation",
+   "title": "Private Transfer",
+   "formattedDate": "Day 1 - Thu December 24, 2026",
+   "date": "2026-12-24",
+   "time": "12:45",
+   "info": [
+    [
+     "Transfer",
+     "Private Transfer"
+    ],
+    [
+     "Pickup Location",
+     "LIR"
+    ],
+    [
+     "Pickup Time",
+     "12:45"
+    ],
+    [
+     "Dropoff Location",
+     "El Establo Mountain Hotel"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - Private Transfer</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Ride CR</strong></div><div><strong>Address</strong>: La Fortuna de San Carlos,Alajuela</div><div><strong>Phone</strong>: 8966-2020, 2469-2020,  2469-2525</div><div><strong>Email</strong>: reservas@ridecr.com</div><div><strong>Representative</strong>: N/A (internal by Andres Medina)</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: 109287</div><div><strong>PO Number</strong>: 419365</div><strong>Paid</strong><br></div></div><div class='col-lg-6'><h2>Transfer Details</h2><p><div><strong>Transportation</strong>: Liberia to Monteverde</div><div><strong>Pickup Date</strong>: 2026-Dec-24</div><div><strong>Pickup Time</strong>: 12:45</div><div><strong>Pickup Location</strong>: LIR</div><div><strong>Dropoff Location</strong>: El Establo Mountain Hotel</div><div><strong>Estimated Duration</strong>: 3.5 hours</div></p></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>Please remember to give this voucher to the provider.</p></div><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8591464",
+   "poId": "421021",
+   "type": "Hotel",
+   "title": "El Establo Mountain Hotel",
+   "formattedDate": "Day 1 - Thu December 24, 2026",
+   "date": "2026-12-24",
+   "time": "16:00",
+   "info": [
+    [
+     "Hotel",
+     "El Establo Mountain Hotel"
+    ],
+    [
+     "Number of Nights",
+     3
+    ],
+    [
+     "Check In Time",
+     "14:00"
+    ],
+    [
+     "Check Out Time",
+     "12:00"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - El Establo Mountain Hotel</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>El Establo Mountain Hotel</strong></div><div><strong>Address</strong>: PO BOX 549-2050 San Pedro</div><div><strong>Phone</strong>: 2645-5110, 2645-5800, 2645-5356, 8549-8181-Whatsapp</div><div><strong>Email</strong>: Info@elestablo.com, yalile.mata@elestablo.com</div><div><strong>Representative</strong>: DA</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: 163821</div><div><strong>PO Number</strong>: 421021</div><strong>Paid - Voucher Number: </strong>950541334<br></div></div><div class='col-lg-6'><div class='mb-3'><h2>Reservation Information</h2><div><strong>Nights of Stay</strong>: 3</div><div><strong>Check-in Date</strong>: 2026-Dec-24</div><div><strong>Checkout Date</strong>: 2026-Dec-27</div></div></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>As stated on your itinerary and Service Agreement, almost no hotels in Costa Rica will guaranty bedding assignments. We always perform a 3-point reservation request, confirmation, and reconfirmation, which specifically details the bedding listed in your itinerary. Thank you for understanding as this is out of our control.</p></div><table class='table table-sm table-bordered w-auto ' style='; '><thead><tr><th scope='col' rowspan='2' >Date</th><th scope='col' rowspan='2' style='text-align: left; '>Room Type</th><th scope='col' rowspan='2' style='text-align: left; '>Guests</th><th scope='col' rowspan='2' >Adults</th><th colspan='2' scope='colgroup' >Kids</th><th colspan='3' scope='colgroup' >Beds</th><th colspan='3' scope='colgroup' >Meals</th></tr><tr><th scope='col' >0-4</th><th scope='col' >5-11</th><th scope='col' >King</th><th scope='col' >Double</th><th scope='col' >Single</th><th scope='col' >B<sup>*</sup></th><th scope='col' >L</th><th scope='col' >D</th></tr></thead><tbody><tr><td rowspan='2' >2026-Dec-24</td><td style='text-align: left; '>Deluxe</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Milind</li><li>Deepa</li><li>Mrunal</li><li>Arya</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td style='text-align: left; '>Deluxe</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Santosh</li><li>Swapna</li><li>Sara</li><li>Aaryan</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td rowspan='2' >2026-Dec-25</td><td style='text-align: left; '>Deluxe</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Milind</li><li>Deepa</li><li>Mrunal</li><li>Arya</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td style='text-align: left; '>Deluxe</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Santosh</li><li>Swapna</li><li>Sara</li><li>Aaryan</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td rowspan='2' >2026-Dec-26</td><td style='text-align: left; '>Deluxe</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Milind</li><li>Deepa</li><li>Mrunal</li><li>Arya</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td style='text-align: left; '>Deluxe</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Santosh</li><li>Swapna</li><li>Sara</li><li>Aaryan</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td colspan=\"13\" style='text-align: left; '><sup>*</sup>Breakfast is included the morning following the night(s) of your stay.</td></tr></tbody><tfoot></tfoot></table><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8591465",
+   "poId": "416153",
+   "type": "Tour",
+   "title": "Selvatura Canopy and Guided Hanging Bridges Combo",
+   "formattedDate": "Day 2 - Fri December 25, 2026",
+   "date": "2026-12-25",
+   "time": "07:50",
+   "info": [
+    [
+     "Activity",
+     "Selvatura Canopy and Guided Hanging Bridges Combo"
+    ],
+    [
+     "Pickup Time",
+     "07:50"
+    ],
+    [
+     "Includes",
+     "Transportation and guide."
+    ],
+    [
+     "What To Bring",
+     "Insect repellent, camera, binoculars, closed toe hiking shoes, sun block, and rain gear."
+    ],
+    [
+     "Number of Participants",
+     "8"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - Selvatura Canopy and Guided Hanging Bridges Combo</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Selvatura</strong></div><div><strong>Address</strong>: 136- 1007 Paseo Colon</div><div><strong>Phone</strong>: 4001-5899 / 4001-7899 / Whatsapp 8485-5682</div><div><strong>Email</strong>: info@selvatura.com</div><div><strong>Representative</strong>: Victor Herrera</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: 254065</div><div><strong>PO Number</strong>: 416153</div><strong>Paid</strong><br></div></div><div class='col-lg-6'><h2>Reservation Information</h2><p><div><strong>Tour Name</strong>: Selvatura Canopy and Guided Hanging Bridges Combo</div><div><strong>Date</strong>: 2026-Dec-25</div><div><strong>Pickup/Meeting Location</strong>: El Establo Mountain Hotel</div><div><strong>Pickup Time</strong>: 07:50</div></p></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>\"Important: Please be waiting at the hotel lobby or designated pickup location at least 5 minutes before your scheduled pickup time. As this is a shared tour, all guests are kindly requested to be ready on time to help ensure a smooth departure and avoid delays affecting other passengers. While tour operators make every effort to follow the scheduled pickup times, unforeseen circumstances may occasionally cause delays. The vehicle can wait a maximum of 5 minutes for guests before continuing the route. We appreciate your punctuality and understanding  .\"<br />\r\n<br />\r\nPlease note that complimentary shared return transportation is included after your activity. However, departures from the park operate on a fixed schedule.<br />\r\nDepending on what time your services conclude, you may take any of the following available shuttles:<br />\r\n\u2022\t11:00 AM<br />\r\n\u2022\t1:00 PM<br />\r\n\u2022\t2:00 PM<br />\r\n\u2022\t3:00 PM<br />\r\n\u2022\t4:30 PM<br />\r\nKindly keep these times in mind as you plan your day to ensure you catch your preferred shuttle back.<br />\r\n<br />\r\nWaiver. <br />\r\nhttps://app.waiverforever.com/pending/JvM9p5Pajs1784760758</p></div><h2>What to Bring</h2><p>Insect repellent, camera, binoculars, closed toe hiking shoes, sun block, and rain gear.</p><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8591478",
+   "poId": "416158",
+   "type": "Tour",
+   "title": "El Cafetal San Luis Coffee & Cultural Tour",
+   "formattedDate": "Day 3 - Sat December 26, 2026",
+   "date": "2026-12-26",
+   "time": "09:30",
+   "info": [
+    [
+     "Activity",
+     "El Cafetal San Luis Coffee & Cultural Tour"
+    ],
+    [
+     "Pickup Time",
+     "09:30"
+    ],
+    [
+     "Includes",
+     "<p>Transportation(depends of location extra fees might apply), Bilingual guide (Spanish or English), Guided tour of the coffee farm, Complete explanation of the coffee process, from planting to cup, Tasting of Costa Rican coffee, Homemade pastries prepared by Do\u00f1a Denia, the farm's host, Authentic cultural and family experience in a rural setting.</p>"
+    ],
+    [
+     "What To Bring",
+     "Comfortable walking clothes, Closed shoes, Sunscreen, Insect repellent (optional), In rainy season: waterproof jacket, Camera or phone essential."
+    ],
+    [
+     "Number of Participants",
+     "8"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - El Cafetal San Luis Coffee & Cultural Tour</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Cafe San Luis Monteverde</strong></div><div><strong>Phone</strong>: 8359-2946, 8319-4992 WA</div><div><strong>Email</strong>: info@cafedesanluis.com</div><div><strong>Representative</strong>: Yendry Ramirez</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: TCSL-019</div><div><strong>PO Number</strong>: 416158</div><strong>Paid - Voucher Number: </strong>950567262<br></div></div><div class='col-lg-6'><h2>Reservation Information</h2><p><div><strong>Tour Name</strong>: El Cafetal San Luis Coffee &amp; Cultural Tour</div><div><strong>Date</strong>: 2026-Dec-26</div><div><strong>Pickup/Meeting Location</strong>: El Establo Mountain Hotel</div><div><strong>Pickup Time</strong>: 09:30</div></p></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>\"Important: Please be waiting at the hotel lobby or designated pickup location at least 5 minutes before your scheduled pickup time. As this is a shared tour, all guests are kindly requested to be ready on time to help ensure a smooth departure and avoid delays affecting other passengers. While tour operators make every effort to follow the scheduled pickup times, unforeseen circumstances may occasionally cause delays. The vehicle can wait a maximum of 5 minutes for guests before continuing the route. We appreciate your punctuality and understanding  .\"</p></div><h2>What to Bring</h2><p>Comfortable walking clothes, Closed shoes, Sunscreen, Insect repellent (optional), In rainy season: waterproof jacket, Camera or phone essential.</p><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8591466",
+   "poId": "416154",
+   "type": "Tour",
+   "title": "Night Tour at Quality Trail",
+   "formattedDate": "Day 3 - Sat December 26, 2026",
+   "date": "2026-12-26",
+   "time": "17:40",
+   "info": [
+    [
+     "Activity",
+     "Night Tour at Quality Trail"
+    ],
+    [
+     "Pickup Time",
+     "17:40"
+    ],
+    [
+     "Includes",
+     "Transportation, park entrance, and guide"
+    ],
+    [
+     "What To Bring",
+     "Insect repellent, camera, close toed shoes, and rain gear."
+    ],
+    [
+     "Number of Participants",
+     "8"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - Night Tour at Quality Trail</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Quality Transfers</strong></div><div><strong>Phone</strong>: 2645-6263, 8712-2118</div><div><strong>Email</strong>: info@qualitytransferscr.com</div><div><strong>Representative</strong>: Michelle Villegas</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: 26510</div><div><strong>PO Number</strong>: 416154</div><strong>Paid</strong><br></div></div><div class='col-lg-6'><h2>Reservation Information</h2><p><div><strong>Tour Name</strong>: Night Tour at Quality Trail</div><div><strong>Date</strong>: 2026-Dec-26</div><div><strong>Pickup/Meeting Location</strong>: El Establo Mountain Hotel</div><div><strong>Pickup Time</strong>: 17:40</div></p></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>\"Important: Please be waiting at the hotel lobby or designated pickup location at least 5 minutes before your scheduled pickup time. As this is a shared tour, all guests are kindly requested to be ready on time to help ensure a smooth departure and avoid delays affecting other passengers. While tour operators make every effort to follow the scheduled pickup times, unforeseen circumstances may occasionally cause delays. The vehicle can wait a maximum of 5 minutes for guests before continuing the route. We appreciate your punctuality and understanding  .\"</p></div><h2>What to Bring</h2><p>Insect repellent, camera, close toed shoes, and rain gear.</p><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8591468",
+   "poId": "416287",
+   "type": "Transportation",
+   "title": "Private Transfer",
+   "formattedDate": "Day 4 - Sun December 27, 2026",
+   "date": "2026-12-27",
+   "time": "10:00",
+   "info": [
+    [
+     "Transfer",
+     "Private Transfer"
+    ],
+    [
+     "Pickup Location",
+     "El Establo Mountain Hotel"
+    ],
+    [
+     "Pickup Time",
+     "10:00"
+    ],
+    [
+     "Dropoff Location",
+     "Arenal Springs Resort and Spa"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - Private Transfer</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Ride CR</strong></div><div><strong>Address</strong>: La Fortuna de San Carlos,Alajuela</div><div><strong>Phone</strong>: 8966-2020, 2469-2020,  2469-2525</div><div><strong>Email</strong>: reservas@ridecr.com</div><div><strong>Representative</strong>: N/A (internal by Andres Medina)</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: 109288</div><div><strong>PO Number</strong>: 416287</div><strong>Paid</strong><br></div></div><div class='col-lg-6'><h2>Transfer Details</h2><p><div><strong>Transportation</strong>: Monteverde to Arenal</div><div><strong>Pickup Date</strong>: 2026-Dec-27</div><div><strong>Pickup Time</strong>: 10:00</div><div><strong>Pickup Location</strong>: El Establo Mountain Hotel</div><div><strong>Dropoff Location</strong>: Arenal Springs Resort and Spa</div><div><strong>Estimated Duration</strong>: 4 hours</div></p></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>Private Land-Boat-Land transfer to Arenal</p></div><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8591469",
+   "poId": "421023",
+   "type": "Hotel",
+   "title": "Arenal Springs Resort and Spa",
+   "formattedDate": "Day 4 - Sun December 27, 2026",
+   "date": "2026-12-27",
+   "time": "15:00",
+   "info": [
+    [
+     "Hotel",
+     "Arenal Springs Resort and Spa"
+    ],
+    [
+     "Number of Nights",
+     3
+    ],
+    [
+     "Check In Time",
+     "15:00"
+    ],
+    [
+     "Check Out Time",
+     "12:00"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - Arenal Springs Resort and Spa</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Arenal Springs Resort</strong></div><div><strong>Address</strong>: Apdo:99-4417 La Fortuna. S.C. 7 kms western from La Fortuna Town</div><div><strong>Phone</strong>: 2479-1212</div><div><strong>Email</strong>: reservaciones@hotelarenalsprings.com</div><div><strong>Representative</strong>: pablo</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: R-0100717</div><div><strong>PO Number</strong>: 421023</div><strong>Paid</strong><br></div></div><div class='col-lg-6'><div class='mb-3'><h2>Reservation Information</h2><div><strong>Nights of Stay</strong>: 3</div><div><strong>Check-in Date</strong>: 2026-Dec-27</div><div><strong>Checkout Date</strong>: 2026-Dec-30</div></div></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>As stated on your itinerary and Service Agreement, almost no hotels in Costa Rica will guaranty bedding assignments. We always perform a 3-point reservation request, confirmation, and reconfirmation, which specifically details the bedding listed in your itinerary. Thank you for understanding as this is out of our control.<br />\r\n<br />\r\nAs a PTW client, your reservation includes a Special 15% discount per person on any SPA Services at the Hotel.<br />\r\nHotel Amenities: https://arenalsprings.info/hotel-amenities/?lang=en</p></div><table class='table table-sm table-bordered w-auto ' style='; '><thead><tr><th scope='col' rowspan='2' >Date</th><th scope='col' rowspan='2' style='text-align: left; '>Room Type</th><th scope='col' rowspan='2' style='text-align: left; '>Guests</th><th scope='col' rowspan='2' >Adults</th><th colspan='2' scope='colgroup' >Kids</th><th colspan='3' scope='colgroup' >Beds</th><th colspan='3' scope='colgroup' >Meals</th></tr><tr><th scope='col' >0-5</th><th scope='col' >6-11</th><th scope='col' >King</th><th scope='col' >Double</th><th scope='col' >Single</th><th scope='col' >B<sup>*</sup></th><th scope='col' >L</th><th scope='col' >D</th></tr></thead><tbody><tr><td rowspan='2' >2026-Dec-27</td><td style='text-align: left; '>Junior Suite</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Milind</li><li>Deepa</li><li>Mrunal</li><li>Arya</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td style='text-align: left; '>Junior Suite</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Santosh</li><li>Swapna</li><li>Sara</li><li>Aaryan</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td rowspan='2' >2026-Dec-28</td><td style='text-align: left; '>Junior Suite</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Milind</li><li>Deepa</li><li>Mrunal</li><li>Arya</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td style='text-align: left; '>Junior Suite</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Santosh</li><li>Swapna</li><li>Sara</li><li>Aaryan</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td rowspan='2' >2026-Dec-29</td><td style='text-align: left; '>Junior Suite</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Milind</li><li>Deepa</li><li>Mrunal</li><li>Arya</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td style='text-align: left; '>Junior Suite</td><td style='text-align: left; '><ul style='margin-bottom: 0; padding-left: 1rem'><li>Santosh</li><li>Swapna</li><li>Sara</li><li>Aaryan</li></ul></td><td >4</td><td >0</td><td >0</td><td >0</td><td >2</td><td >0</td><td >&#10003;</td><td ></td><td ></td></tr><tr><td colspan=\"13\" style='text-align: left; '><sup>*</sup>Breakfast is included the morning following the night(s) of your stay.</td></tr></tbody><tfoot></tfoot></table><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8591470",
+   "poId": "416156",
+   "type": "Tour",
+   "title": "Whitewater Rafting Adventure on the Rio Balsa Class II and III",
+   "formattedDate": "Day 5 - Mon December 28, 2026",
+   "date": "2026-12-28",
+   "time": "10:10",
+   "info": [
+    [
+     "Activity",
+     "Whitewater Rafting Adventure on the Rio Balsa Class II and III"
+    ],
+    [
+     "Pickup Time",
+     "10:10"
+    ],
+    [
+     "Includes",
+     "Guides, safety kayaker, transportation, lunch."
+    ],
+    [
+     "What To Bring",
+     "Clothes that can get wet, secure shoes, sun block, dry clothes to change into."
+    ],
+    [
+     "Number of Participants",
+     "8"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - Whitewater Rafting Adventure on the Rio Balsa Class II and III</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Wave Expeditions</strong></div><div><strong>Address</strong>: Apartado 122, La Fortuna, Alajuela, Costa Rica</div><div><strong>Phone</strong>: 8819-6747, 2479-7262 ext 101</div><div><strong>Email</strong>: info@waveexpeditions.com</div><div><strong>Representative</strong>: Carlos Monterrey</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: R57541</div><div><strong>PO Number</strong>: 416156</div><strong>Paid</strong><br></div></div><div class='col-lg-6'><h2>Reservation Information</h2><p><div><strong>Tour Name</strong>: Whitewater Rafting Adventure on the Rio Balsa Class II and III</div><div><strong>Date</strong>: 2026-Dec-28</div><div><strong>Pickup/Meeting Location</strong>: Arenal Springs Resort and Spa</div><div><strong>Pickup Time</strong>: 10:10</div></p></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>\"Important: Please be waiting at the hotel lobby or designated pickup location at least 5 minutes before your scheduled pickup time. As this is a shared tour, all guests are kindly requested to be ready on time to help ensure a smooth departure and avoid delays affecting other passengers. While tour operators make every effort to follow the scheduled pickup times, unforeseen circumstances may occasionally cause delays. The vehicle can wait a maximum of 5 minutes for guests before continuing the route. We appreciate your punctuality and understanding  .\"</p></div><h2>What to Bring</h2><p>Clothes that can get wet, secure shoes, sun block, dry clothes to change into.</p><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8591471",
+   "poId": "422948",
+   "type": "Tour",
+   "title": "Combo Tour Arenal Volcano and La Fortuna Waterfall",
+   "formattedDate": "Day 6 - Tue December 29, 2026",
+   "date": "2026-12-29",
+   "time": "07:30",
+   "info": [
+    [
+     "Activity",
+     "Combo Tour Arenal Volcano and La Fortuna Waterfall"
+    ],
+    [
+     "Pickup Time",
+     "07:30"
+    ],
+    [
+     "Includes",
+     "Guide, transportation, lunch and entrance to the private reserve."
+    ],
+    [
+     "What To Bring",
+     "Binoculars, camera, towel, fully enclosed shoes, insect repellent, rain gear."
+    ],
+    [
+     "Number of Participants",
+     "8"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - Combo Tour Arenal Volcano and La Fortuna Waterfall</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Ride CR</strong></div><div><strong>Address</strong>: La Fortuna de San Carlos,Alajuela</div><div><strong>Phone</strong>: 8966-2020, 2469-2020,  2469-2525</div><div><strong>Email</strong>: reservas@ridecr.com</div><div><strong>Representative</strong>: N/A (internal by Andres Medina)</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: 109149</div><div><strong>PO Number</strong>: 422948</div><strong>Paid</strong><br></div></div><div class='col-lg-6'><h2>Reservation Information</h2><p><div><strong>Tour Name</strong>: Combo Tour Arenal Volcano and La Fortuna Waterfall</div><div><strong>Date</strong>: 2026-Dec-29</div><div><strong>Pickup/Meeting Location</strong>: Arenal Springs Resort and Spa</div><div><strong>Pickup Time</strong>: 07:30</div></p></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>\"Important: Please be waiting at the hotel lobby or designated pickup location at least 5 minutes before your scheduled pickup time. As this is a shared tour, all guests are kindly requested to be ready on time to help ensure a smooth departure and avoid delays affecting other passengers. While tour operators make every effort to follow the scheduled pickup times, unforeseen circumstances may occasionally cause delays. The vehicle can wait a maximum of 5 minutes for guests before continuing the route. We appreciate your punctuality and understanding  .\"</p></div><h2>What to Bring</h2><p>Binoculars, camera, towel, fully enclosed shoes, insect repellent, rain gear.</p><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8591472",
+   "poId": "416490",
+   "type": "Transportation",
+   "title": "Custom Transfer",
+   "formattedDate": "Day 7 - Wed December 30, 2026",
+   "date": "2026-12-30",
+   "time": "09:00",
+   "info": [
+    [
+     "Transfer",
+     "Custom Transfer"
+    ],
+    [
+     "Pickup Location",
+     "Arenal Springs Resort and Spa"
+    ],
+    [
+     "Pickup Time",
+     "09:00"
+    ],
+    [
+     "Dropoff Location",
+     "Not Provided - Tamarindo"
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - Custom Transfer</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Ride CR</strong></div><div><strong>Address</strong>: La Fortuna de San Carlos,Alajuela</div><div><strong>Phone</strong>: 8966-2020, 2469-2020,  2469-2525</div><div><strong>Email</strong>: reservas@ridecr.com</div><div><strong>Representative</strong>: N/A (internal by Andres Medina)</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: 109651</div><div><strong>PO Number</strong>: 416490</div><strong>Paid</strong><br></div></div><div class='col-lg-6'><h2>Transfer Details</h2><p><div><strong>Transportation</strong>: Arenal to Tamarindo</div><div><strong>Pickup Date</strong>: 2026-Dec-30</div><div><strong>Pickup Time</strong>: 09:00</div><div><strong>Pickup Location</strong>: Arenal Springs Resort and Spa</div><div><strong>Dropoff Location</strong>: Not Provided - Tamarindo</div></p></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>Pick up Time: Arenal Springs Resort and Spa.<br />\r\n<br />\r\nPick up time 09:00a.m<br />\r\n<br />\r\nDrop Off Location: Hotel Pasatiempo.<br />\r\n<br />\r\nThis Transfer includes 3 hours stop at Rio Celeste.<br />\r\n<br />\r\nNOT INCLUDED:  guide and meals.</p></div><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  },
+  {
+   "id": "8664497",
+   "poId": "419503",
+   "type": "Transportation",
+   "title": "Private Transfer",
+   "formattedDate": "Day 10 - Sat January 2, 2027",
+   "date": "2027-01-02",
+   "time": "11:00",
+   "info": [
+    [
+     "Transfer",
+     "Private Transfer"
+    ],
+    [
+     "Pickup Location",
+     "Not Provided - Tamarindo Hotel Pasatiempo"
+    ],
+    [
+     "Pickup Time",
+     "11:00"
+    ],
+    [
+     "Dropoff Location",
+     "Not Provided - Fairfield by Marriott San Jos\u00e9."
+    ]
+   ],
+   "voucher": "<div class='border rounded p-2 my-2 lh-sm'><h1>Voucher - Private Transfer</h1>            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        <div class='row border rounded bg-body-secondary mx-0 my-2 p-2'><div class='col-lg-6'><div class='mb-3'><h2>Provider Data</h2><div><strong>Ride CR</strong></div><div><strong>Address</strong>: La Fortuna de San Carlos,Alajuela</div><div><strong>Phone</strong>: 8966-2020, 2469-2020,  2469-2525</div><div><strong>Email</strong>: reservas@ridecr.com</div><div><strong>Representative</strong>: N/A (internal by Andres Medina)</div></div><div class='mb-3'><h2>PO Information</h2><div><strong>Confirmation Number</strong>: 113755</div><div><strong>PO Number</strong>: 419503</div><strong>Paid</strong><br></div></div><div class='col-lg-6'><h2>Transfer Details</h2><p><div><strong>Transportation</strong>: Tamarindo to San Jose</div><div><strong>Pickup Date</strong>: 2027-Jan-02</div><div><strong>Pickup Time</strong>: 11:00</div><div><strong>Pickup Location</strong>: Not Provided - Tamarindo Hotel Pasatiempo</div><div><strong>Dropoff Location</strong>: Not Provided - Fairfield by Marriott San Jos\u00e9.</div><div><strong>Estimated Duration</strong>: 5.5 hours</div></p></div><h2>Client Information</h2><div><strong>Group Name</strong>: Santosh</div><div><strong>Leader Name</strong>: Milind, Santosh</div><div><strong>Number of Guests</strong>: 8</div><div><strong>Guest List</strong>: <ul class='ps-5' style='columns: 16rem auto; column-gap: 2rem'><li style='break-inside: avoid'>Deepa</li><li style='break-inside: avoid'>Milind</li><li style='break-inside: avoid'>Mrunal</li><li style='break-inside: avoid'>Santosh</li><li style='break-inside: avoid'>Sara</li><li style='break-inside: avoid'>Swapna</li><li style='break-inside: avoid'>Arya</li><li style='break-inside: avoid'>Aaryan</li></ul></div><h2>Comments or Special Instructions</h2><p>The departure time has been established in accordance with the operational and logistical standards defined for each route and destination. In determining this schedule, several factors are taken into consideration, including the season of the year, estimated travel duration, typical traffic conditions, and our extensive operational experience.<br />\r\nFor these reasons, the assigned departure time represents our official recommendation, designed to ensure the smooth execution of the itinerary and an optimal travel experience. However, should you wish to request a different departure time, we will be pleased to review the possibility of accommodating such a change, subject to operational availability.<br />\r\nPlease note that if the requested departure time falls outside our recommended guidelines, any adjustment will be made with the client's full understanding and express acceptance that they assume responsibility for the consequences of this decision. Accordingly, our company shall not be held liable for any itinerary disruptions, delays, or inconveniences that may arise as a result of such modification.<br />\r\nIf you choose to change your time, we must receive the request at least 3 business days in advance, and of course, changes are always subject to availability.</p></div><hr><div style=\"text-align: center; font-weight: bold;\">\r\n<div>If you have any questions about this voucher, please contact</div>\r\n<div>Phone: 2694-0400, Fax: 2694-0008, Email: concierge@pacifictradewinds.com</div>\r\n<div>Emergency Contact Phone Number: 8703-9142</div>\r\n</div></div>"
+  }
+ ],
+ "travelStartDate": "2026-12-24",
+ "travelEndDate": "2027-01-03",
+ "companyContact": "            <div class='row'>\n                <div class='col-md-8 col-sm-6' style='font-size: 0.8em'>\n                    <strong>Pacific Trade Winds</strong><br>\n                    Condominio Solarium, Office 25F, Liberia, Guanacaste, 50101<br>\n                    <p>Toll Free from the United States and Canada:\u00a0<a href=\"tel:+18668539426\">1-800-630-9126</a><br>Other countries: <a href=\"tel:+50626940400\">+506-2694-0400</a><br>In Costa Rica, 7am - 9pm: <a href=\"tel:+50626940400\">2694-0400</a><br>In Costa Rica, 9pm - 7am: <a href=\"tel:+50687039142\">8703-9142</a></p>                </div>\n                <div class='col-md-4 col-sm-6'>\n                                            <img src='/graphics/logo-ptw-voucher.png' alt=\"Pacific Trade Winds\" height='80' style='height: 80px'/>\n                                    </div>\n            </div>\n        ",
+ "showWarning": false
+}
