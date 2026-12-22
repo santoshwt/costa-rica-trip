@@ -33,3 +33,4 @@ summary::-webkit-details-marker{display:none}summary::before{content:"▸ "}deta
 .voucher th,.voucher td{border:1px solid var(--bd);padding:.2rem .4rem;text-align:center}
 .voucher hr{border:0;border-top:1px solid var(--bd)}
 @media print{#top{position:static}details{display:block}details>*{display:block}}
+.t-flight{border-left-color:#7c3aed}
