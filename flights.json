@@ -1,6 +1,134 @@
 [
- {"date":"2026-12-23","time":"23:59","title":"B6 900 · JetBlue · LAX → FLL","info":[["Route","Los Angeles (LAX) → Ft Lauderdale (FLL)"],["Departs","Wed Dec 23, 11:59 PM · Terminal 1"],["Arrives","Thu Dec 24, 7:54 AM · Terminal 3"],["Duration","4h 55m · Non-stop"],["Class / Status","Economy · Confirmed"],["Booking ref","MLTKQX / LSVONQ"]]},
- {"date":"2026-12-24","time":"12:00","title":"B6 1157 · JetBlue · FLL → LIR","info":[["Route","Ft Lauderdale (FLL) → Guanacaste (LIR)"],["Departs","Thu Dec 24, 12:00 PM · Terminal 3"],["Arrives","Thu Dec 24, 2:04 PM"],["Duration","3h 00m · Non-stop"],["Class / Status","Economy · Confirmed"],["Booking ref","MLTKQX / LSVONQ"]]},
- {"date":"2027-01-03","time":"15:05","title":"AV 318 · Avianca · SJO → SAL","info":[["Route","San José (SJO) → San Salvador (SAL)"],["Departs","Sun Jan 3, 3:05 PM"],["Arrives","Sun Jan 3, 4:30 PM · Terminal M"],["Duration","1h 15m · Non-stop"],["Operated by","Taca International Airlines"],["Class / Status","Economy · Confirmed"],["Booking ref","CBG288"]]},
- {"date":"2027-01-03","time":"17:35","title":"AV 520 · Avianca · SAL → LAX","info":[["Route","San Salvador (SAL) → Los Angeles (LAX)"],["Departs","Sun Jan 3, 5:35 PM"],["Arrives","Sun Jan 3, 9:15 PM · Terminal B"],["Duration","5h 40m · Non-stop"],["Class / Status","Economy · Confirmed"],["Booking ref","CBG288"]]}
+ {
+  "date": "2026-12-23",
+  "time": "23:59",
+  "title": "B6 900 · JetBlue · LAX → FLL",
+  "info": [
+   [
+    "Route",
+    "Los Angeles (LAX) → Ft Lauderdale (FLL)"
+   ],
+   [
+    "Departs",
+    "Wed Dec 23, 11:59 PM · Terminal 1"
+   ],
+   [
+    "Arrives",
+    "Thu Dec 24, 7:54 AM · Terminal 3"
+   ],
+   [
+    "Duration",
+    "4h 55m · Non-stop"
+   ],
+   [
+    "Class / Status",
+    "Economy · Confirmed"
+   ],
+   [
+    "Booking ref",
+    "LSVONQ"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "time": "12:00",
+  "title": "B6 1157 · JetBlue · FLL → LIR",
+  "info": [
+   [
+    "Route",
+    "Ft Lauderdale (FLL) → Guanacaste (LIR)"
+   ],
+   [
+    "Departs",
+    "Thu Dec 24, 12:00 PM · Terminal 3"
+   ],
+   [
+    "Arrives",
+    "Thu Dec 24, 2:04 PM"
+   ],
+   [
+    "Duration",
+    "3h 00m · Non-stop"
+   ],
+   [
+    "Class / Status",
+    "Economy · Confirmed"
+   ],
+   [
+    "Booking ref",
+    "LSVONQ"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-03",
+  "time": "09:45",
+  "title": "AV 318 · Avianca · SJO → SAL",
+  "info": [
+   [
+    "Route",
+    "San José (SJO) → San Salvador (SAL)"
+   ],
+   [
+    "Departs",
+    "Sun Jan 3, 9:45 AM · Terminal M"
+   ],
+   [
+    "Arrives",
+    "Sun Jan 3, 11:00 AM"
+   ],
+   [
+    "Duration",
+    "1h 15m · Non-stop"
+   ],
+   [
+    "Operated by",
+    "Taca International Airlines"
+   ],
+   [
+    "Class / Status",
+    "Economy · Confirmed"
+   ],
+   [
+    "Booking ref",
+    "CBG288"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-03",
+  "time": "18:15",
+  "title": "AV 528 · Avianca · SAL → LAX",
+  "info": [
+   [
+    "Route",
+    "San Salvador (SAL) → Los Angeles (LAX)"
+   ],
+   [
+    "Departs",
+    "Sun Jan 3, 6:15 PM"
+   ],
+   [
+    "Arrives",
+    "Sun Jan 3, 9:50 PM · Terminal B"
+   ],
+   [
+    "Duration",
+    "5h 35m · Non-stop"
+   ],
+   [
+    "Operated by",
+    "Taca International Airlines"
+   ],
+   [
+    "Class / Status",
+    "Economy · Confirmed"
+   ],
+   [
+    "Booking ref",
+    "CBG288"
+   ]
+  ]
+ }
 ]
